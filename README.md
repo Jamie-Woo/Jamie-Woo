@@ -1,11 +1,12 @@
 ###  About Me
-- I’m a student interested in Data Science and International Development.
-- I have experience in site selection analysis and predictive modeling from the academic field.
-- Completed a field volunteering work as a Data Analytics Assistent at World Food Programme El Salvador through KOICA-UNV program.
+I am a master’s student in data science at KDI School expected to graduate in May 2027, with a strong
+interest in public policy and humanitarian work. Having worked as a Data Analytics Assistant at the UN World
+Food Programme and in research roles at KDI and KDI School, I enjoy turning data into policy-relevant
+evidence, and my current research focuses on household energy use and tariff reform in Kyrgyzstan.
 
 ###  Technical Skills
-- Python, SPSS, SQL
-- Data mining, machine learning
+- Python, STATA, SPSS, SQL, R, Kobo Toolbox, QGIS
+- Data mining, machine learning, GIS
 
 ###  Featured Projects
 - Projects and work experiences carried out through academic courses and club activities
