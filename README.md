@@ -4,7 +4,7 @@ interest in public policy and humanitarian work. Having worked as a Data Analyti
 Food Programme and in research roles at KDI and KDI School, I enjoy turning data into policy-relevant
 evidence, and my current research focuses on household energy use and tariff reform in Kyrgyzstan.
 
-## Selected Projects
+### Selected Projects
 
 | Repository | Access | Description |
 |---|---|---|
